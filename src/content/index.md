@@ -17,6 +17,8 @@ CCICF 한불상공회의소는 프랑스에 진출한 한국 기업들을 중심
 
 ## 2025/2026년 행사
 
+![CCICF 장학금 2026 안내: 1인당 1,000유로, INALCO와 Université Paris Cité 한국어 전공 학생](/assets/media/ccicf-scholarship-2026.jpg)
+![CCICF 와인 테이스팅에 참석한 회원들, 2026년 11월](/assets/media/ccicf-wine-class-2026-11-1.jpg)
 ![‘France-Corée : 140 ans d’histoire et d’amitié partagées’ 행사 연설](https://static.wixstatic.com/media/aeec53_caa45cd911234f819cffc39024ec5f78~mv2.png)
 ![‘France-Corée : 140 ans’ 행사 패널 토론, 2026년 10월 16일](https://static.wixstatic.com/media/aeec53_bbb9dac61c1f4f63b96fb6946ff893f2~mv2.jpg)
 ![박람회 강연장의 CCICF 발표](https://static.wixstatic.com/media/aeec53_da4f7af40c434c7faba7dd1df137d048~mv2.png)
@@ -29,6 +31,21 @@ CCICF 한불상공회의소는 프랑스에 진출한 한국 기업들을 중심
 ![CCICF 제22회 연례총회 안내, Salon Grand Opéra](https://static.wixstatic.com/media/dfe178_77d1ce1399084a55b72bb903cebd93be~mv2.jpg)
 ![제22회 연례총회 진행 모습](https://static.wixstatic.com/media/dfe178_f97a9817cf8e4ddb829baa9703b8bad8~mv2.jpg)
 ![제22회 연례총회 회의장](https://static.wixstatic.com/media/dfe178_e3f381d74f3842af8ad74a8ef69ad6db~mv2.jpg)
+
+### CCICF 장학금 2026
+
+CCICF가 INALCO와 파리 시테 대학교(Université Paris Cité) 한국어 전공 학생(Licence LLCER)에게 1인당 1,000유로의 장학금을 기부했습니다. 지원자는 양국 사회에 대한 기여, 실현 가능성, 관련 경험 등 7개 항목, 20점 만점 기준으로 평가되었습니다. 대학이 후보 3명을 추천하고, CCICF 회원 투표와 대학과의 협의를 거쳐 최종 수혜자를 결정했습니다.
+
+[선발 기준과 절차 자세히 보기](2026.html)
+
+### CCICF 프라이빗 와인 테이스팅
+
+- **일시:** 2026년 11월 25일(수)·27일(금) 저녁 7시 30분
+- **장소:** Cave Vino Sapiens (145 Rue Saint-Dominique, 75007 Paris)
+
+와인 전문가 김규학('프랑스와요')과 함께 '프랑스 와인 한 바퀴, 오늘의 5잔'을 주제로 샴페인, 부르고뉴, 랑그독, 보르도 와인 다섯 잔을 비교했습니다.
+
+[사진과 와인 목록 보기](2026.html)
 
 ### 사랑의 김치 나눔 축제 (재불한인여성회)
 

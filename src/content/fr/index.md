@@ -17,6 +17,8 @@ En 2026, année Eulsa, nous redoublerons d'efforts pour contribuer plus encore �
 
 ## Événements 2025/2026
 
+![Bourses CCICF 2026 : 1 000 € chacune pour des étudiants en coréen de l'INALCO et de l'Université Paris Cité](/assets/media/ccicf-scholarship-2026.jpg)
+![Membres participant à la dégustation de vins de la CCICF, novembre 2026](/assets/media/ccicf-wine-class-2026-11-1.jpg)
 ![Discours lors de « France-Corée : 140 ans d’histoire et d’amitié partagées »](https://static.wixstatic.com/media/aeec53_caa45cd911234f819cffc39024ec5f78~mv2.png)
 ![Table ronde « France-Corée : 140 ans », 16 octobre 2026](https://static.wixstatic.com/media/aeec53_bbb9dac61c1f4f63b96fb6946ff893f2~mv2.jpg)
 ![Présentation de la CCICF dans l’espace conférences d’un salon](https://static.wixstatic.com/media/aeec53_da4f7af40c434c7faba7dd1df137d048~mv2.png)
@@ -29,6 +31,21 @@ En 2026, année Eulsa, nous redoublerons d'efforts pour contribuer plus encore �
 ![Panneau de la 22e assemblée générale annuelle de la CCICF, Salon Grand Opéra](https://static.wixstatic.com/media/dfe178_77d1ce1399084a55b72bb903cebd93be~mv2.jpg)
 ![Déroulement de la 22e assemblée générale annuelle](https://static.wixstatic.com/media/dfe178_f97a9817cf8e4ddb829baa9703b8bad8~mv2.jpg)
 ![Salle de la 22e assemblée générale annuelle](https://static.wixstatic.com/media/dfe178_e3f381d74f3842af8ad74a8ef69ad6db~mv2.jpg)
+
+### Bourses CCICF 2026
+
+La CCICF a fait don de bourses de 1 000 € chacune à des étudiants en coréen de l'INALCO et de l'Université Paris Cité (Licence LLCER). Les candidatures ont été notées sur 20 points selon sept critères, dont la contribution aux deux sociétés, la faisabilité et l'expérience pertinente. L'université a présélectionné trois candidats ; les membres de la CCICF ont voté, puis le choix final a été arrêté en concertation avec l'université.
+
+[Voir les critères et la procédure](2026.html)
+
+### Dégustation de vins privée de la CCICF
+
+- **Date :** 25 novembre 2026 (mercredi) et 27 novembre 2026 (vendredi), 19h30
+- **Lieu :** Cave Vino Sapiens (145 rue Saint-Dominique, 75007 Paris)
+
+Avec l'expert Kim Gyu-hak (« France Wayo »), les participants ont fait « le tour de France des vins en cinq verres » : Champagne, Bourgogne, Languedoc et Bordeaux.
+
+[Voir les photos et la liste des vins](2026.html)
 
 ### Fête du partage du kimchi (AFCF KOWIN France)
 
