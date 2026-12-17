@@ -20,18 +20,17 @@ title: Organisation
 ### Membres du conseil d'administration
 
 - Ambassade de la République de Corée en France
-- KEB Hana Bank, succursale de Paris
-- Samsung Electronics France
 - Cabinet Archè
+- FC Logistique
+- Hyundai Motor France
+- KEB Hana Bank, succursale de Paris
+- KHNP Paris
+- KOTRA
 - LG Electronics France
 - Office National du Tourisme Coréen (KTO), bureau de Paris
-- Hyundai Motor France
-- KHNP Paris
-- FC Logistique
+- Samsung Electronics France
 - SK Functional Polymer
-- Asiana Airlines Paris
 - Vatech Global
-- KOTRA
 
 ## Historique
 

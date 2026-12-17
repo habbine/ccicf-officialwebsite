@@ -546,7 +546,7 @@ def members_html(lang):
         parts += links
         return f'<article class="member-card tier-{tier}" data-cats="{sec}">{"".join(parts)}</article>'
     out = [f'<p class="members-intro">{t["members_intro"]}</p>']
-    honor = [m for m in members if m["tier"] == "honor"]
+    honor = sorted((m for m in members if m["tier"] == "honor"), key=lambda m: fold(names(m)[0]))
     rest = [m for m in members if m["tier"] != "honor"]
     if honor:
         out.append(f'<section class="honor-band" aria-labelledby="tier-honor"><h2 id="tier-honor">{t["tiers"]["honor"]}</h2>'
@@ -560,7 +560,7 @@ def members_html(lang):
         group = [m for m in rest if m["tier"] == tier]
         if not group:
             continue
-        group.sort(key=lambda m: names(m)[0].lower())
+        group.sort(key=lambda m: fold(names(m)[0]))
         out.append(f'<section class="tier tier-{tier}" aria-labelledby="tier-{tier}"><h2 id="tier-{tier}">{t["tiers"][tier]}</h2>'
                    f'<div class="member-grid">{"".join(card(m, tier) for m in group)}</div></section>')
     return "".join(out)

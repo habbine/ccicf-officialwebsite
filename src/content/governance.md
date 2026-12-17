@@ -19,19 +19,18 @@ title: 조직
 
 ### Board Members
 
-- 주 프랑스 대한민국 대사관
+- FC Logistique
 - KEB 하나은행 파리 지점
+- SK Functional Polymer
+- 바텍 글로벌
 - 삼성전자 프랑스
 - 아르케 (법무법인)
 - 엘지전자 프랑스
-- 한국 관광공사 파리 지사
-- 현대 자동차 프랑스
-- 한국수력원자력 (KHNP) 파리
-- FC Logistique
-- SK Functional Polymer
-- 아시아나항공 파리
-- 바텍 글로벌
+- 주 프랑스 대한민국 대사관
 - 코트라 (KOTRA)
+- 한국 관광공사 파리 지사
+- 한국수력원자력 (KHNP) 파리
+- 현대 자동차 프랑스
 
 ## 연혁
 
