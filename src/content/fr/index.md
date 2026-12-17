@@ -29,6 +29,7 @@ En 2026, année Eulsa, nous redoublerons d'efforts pour contribuer plus encore �
 ![Participants à un séminaire](https://static.wixstatic.com/media/aeec53_806dcfe6be9a47eeaef648b39abf2754~mv2.jpg)
 ![Photo de groupe devant l’Hôtel de Ville de Paris](https://static.wixstatic.com/media/aeec53_4bdf7ccb47ed4e8fa6ba14624753e2f1~mv2.jpeg)
 ![Photo de groupe avec familles devant l’Hôtel de Ville de Paris](https://static.wixstatic.com/media/aeec53_3484c86628c64ff086c30359476027cb~mv2.jpeg)
+![Participants devant le musée du Louvre](/assets/media/ccicf-walking-tour-2026-louvre.jpg)
 ![Panneau de la 22e assemblée générale annuelle de la CCICF, Salon Grand Opéra](https://static.wixstatic.com/media/dfe178_77d1ce1399084a55b72bb903cebd93be~mv2.jpg)
 ![Déroulement de la 22e assemblée générale annuelle](https://static.wixstatic.com/media/dfe178_f97a9817cf8e4ddb829baa9703b8bad8~mv2.jpg)
 ![Salle de la 22e assemblée générale annuelle](https://static.wixstatic.com/media/dfe178_e3f381d74f3842af8ad74a8ef69ad6db~mv2.jpg)
@@ -56,6 +57,15 @@ La CCICF a fait don de bourses de 1 000 € chacune à des étudiants en coréen
 Avec l'expert Kim Gyu-hak (« France Wayo »), les participants ont fait « le tour de France des vins en cinq verres » : Champagne, Bourgogne, Languedoc et Bordeaux.
 
 [Voir les photos et la liste des vins](2026.html)
+
+### Visites historiques de Paris avec la CCICF
+
+- **Dates :** mai, juin, septembre et octobre 2026
+- **Guide :** Kim Ji-young, autrice de « Paris, voyage dans le temps » (『파리 시간 여행』, Hankook NCD Media, 2024)
+
+Des membres et leurs familles ont découvert l'histoire de Paris à pied, de l'Hôtel de Ville au Louvre. [Présentation du livre (en coréen)](https://www.francezone.com/news/articleView.html?idxno=2497226)
+
+[Voir les photos](2026.html)
 
 ### Fête du partage du kimchi (AFCF KOWIN France)
 

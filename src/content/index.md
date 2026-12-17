@@ -29,6 +29,7 @@ CCICF 한불상공회의소는 프랑스에 진출한 한국 기업들을 중심
 ![세미나 참석자들](https://static.wixstatic.com/media/aeec53_806dcfe6be9a47eeaef648b39abf2754~mv2.jpg)
 ![파리 시청 앞 단체 사진](https://static.wixstatic.com/media/aeec53_4bdf7ccb47ed4e8fa6ba14624753e2f1~mv2.jpeg)
 ![파리 시청 앞 가족 참가자 단체 사진](https://static.wixstatic.com/media/aeec53_3484c86628c64ff086c30359476027cb~mv2.jpeg)
+![루브르 박물관 앞 투어 참가자들](/assets/media/ccicf-walking-tour-2026-louvre.jpg)
 ![CCICF 제22회 연례총회 안내, Salon Grand Opéra](https://static.wixstatic.com/media/dfe178_77d1ce1399084a55b72bb903cebd93be~mv2.jpg)
 ![제22회 연례총회 진행 모습](https://static.wixstatic.com/media/dfe178_f97a9817cf8e4ddb829baa9703b8bad8~mv2.jpg)
 ![제22회 연례총회 회의장](https://static.wixstatic.com/media/dfe178_e3f381d74f3842af8ad74a8ef69ad6db~mv2.jpg)
@@ -56,6 +57,15 @@ CCICF가 INALCO와 파리 시테 대학교(Université Paris Cité) 한국어 �
 와인 전문가 김규학('프랑스와요')과 함께 '프랑스 와인 한 바퀴, 오늘의 5잔'을 주제로 샴페인, 부르고뉴, 랑그독, 보르도 와인 다섯 잔을 비교했습니다.
 
 [사진과 와인 목록 보기](2026.html)
+
+### CCICF 파리 역사 투어
+
+- **일시:** 2026년 5월, 6월, 9월, 10월
+- **안내:** 김지영 작가, 『파리 시간 여행』(한국NCD미디어, 2024) 저자
+
+회원과 가족들이 파리 시청에서 루브르까지 걸으며 파리의 역사를 배웠습니다. [『파리 시간 여행』 소개 기사 보기](https://www.francezone.com/news/articleView.html?idxno=2497226)
+
+[사진 보기](2026.html)
 
 ### 사랑의 김치 나눔 축제 (재불한인여성회)
 
