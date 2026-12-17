@@ -17,6 +17,7 @@ En 2026, année Eulsa, nous redoublerons d'efforts pour contribuer plus encore �
 
 ## Événements 2025/2026
 
+![Soirée de fin d'année 2026 de la CCICF, 16 décembre 2026](/assets/media/ccicf-year-end-2026-speech.jpg)
 ![Bourses CCICF 2026 : 1 000 € chacune pour des étudiants en coréen de l'INALCO et de l'Université Paris Cité](/assets/media/ccicf-scholarship-2026.jpg)
 ![Membres participant à la dégustation de vins de la CCICF, novembre 2026](/assets/media/ccicf-wine-class-2026-11-1.jpg)
 ![Discours lors de « France-Corée : 140 ans d’histoire et d’amitié partagées »](https://static.wixstatic.com/media/aeec53_caa45cd911234f819cffc39024ec5f78~mv2.png)
@@ -31,6 +32,15 @@ En 2026, année Eulsa, nous redoublerons d'efforts pour contribuer plus encore �
 ![Panneau de la 22e assemblée générale annuelle de la CCICF, Salon Grand Opéra](https://static.wixstatic.com/media/dfe178_77d1ce1399084a55b72bb903cebd93be~mv2.jpg)
 ![Déroulement de la 22e assemblée générale annuelle](https://static.wixstatic.com/media/dfe178_f97a9817cf8e4ddb829baa9703b8bad8~mv2.jpg)
 ![Salle de la 22e assemblée générale annuelle](https://static.wixstatic.com/media/dfe178_e3f381d74f3842af8ad74a8ef69ad6db~mv2.jpg)
+
+### Soirée de fin d'année 2026 de la CCICF
+
+- **Date :** 16 décembre 2026
+- **Lieu :** Yachts de Paris, Port Henri IV (face au 10 bis quai Henri IV, 75004 Paris)
+
+70 membres et invités ont clôturé l'année sur la Seine, autour d'un dîner, de musique live et d'un tirage au sort.
+
+[Voir les photos](2026.html)
 
 ### Bourses CCICF 2026
 

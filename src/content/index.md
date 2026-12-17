@@ -17,6 +17,7 @@ CCICF 한불상공회의소는 프랑스에 진출한 한국 기업들을 중심
 
 ## 2025/2026년 행사
 
+![CCICF 2026 송년의 밤, 2026년 12월 16일](/assets/media/ccicf-year-end-2026-speech.jpg)
 ![CCICF 장학금 2026 안내: 1인당 1,000유로, INALCO와 Université Paris Cité 한국어 전공 학생](/assets/media/ccicf-scholarship-2026.jpg)
 ![CCICF 와인 테이스팅에 참석한 회원들, 2026년 11월](/assets/media/ccicf-wine-class-2026-11-1.jpg)
 ![‘France-Corée : 140 ans d’histoire et d’amitié partagées’ 행사 연설](https://static.wixstatic.com/media/aeec53_caa45cd911234f819cffc39024ec5f78~mv2.png)
@@ -31,6 +32,15 @@ CCICF 한불상공회의소는 프랑스에 진출한 한국 기업들을 중심
 ![CCICF 제22회 연례총회 안내, Salon Grand Opéra](https://static.wixstatic.com/media/dfe178_77d1ce1399084a55b72bb903cebd93be~mv2.jpg)
 ![제22회 연례총회 진행 모습](https://static.wixstatic.com/media/dfe178_f97a9817cf8e4ddb829baa9703b8bad8~mv2.jpg)
 ![제22회 연례총회 회의장](https://static.wixstatic.com/media/dfe178_e3f381d74f3842af8ad74a8ef69ad6db~mv2.jpg)
+
+### CCICF 2026 송년의 밤
+
+- **일시:** 2026년 12월 16일
+- **장소:** Yachts de Paris, Port Henri IV (10 bis Quai Henri IV 맞은편, 75004 Paris)
+
+회원사와 내빈 70명이 센강 위 선상에서 만찬과 라이브 음악, 경품 추첨을 즐기며 한 해를 마무리했습니다.
+
+[사진 보기](2026.html)
 
 ### CCICF 장학금 2026
 
