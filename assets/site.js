@@ -103,7 +103,7 @@
     // Activity cards link to "?type=…#archive": apply without reloading when already on the page.
     document.querySelectorAll('a.type-link').forEach(function (a) {
       a.addEventListener('click', function (e) {
-        var type = new URL(a.href).searchParams.get('type');
+        var type = new URL(a.href).searchParams.get('type') || 'all';
         var chip = archive.querySelector('.chip[data-filter="' + type + '"]');
         if (!chip) return;
         e.preventDefault();
@@ -117,6 +117,52 @@
   var cards = document.querySelectorAll('.events .event, .member-grid .member-card');
   if (content && cards.length && content.querySelector(':scope > .filters')) {
     setup(content, Array.prototype.slice.call(cards));
+  }
+
+  // Year pages: a link to one event (#id, e.g. from "latest events") shows that event alone,
+  // with a way back to the whole year. Without JavaScript the page simply scrolls to it.
+  var eventList = document.querySelector('.content .events');
+  if (eventList && content) {
+    var isFr = document.documentElement.lang === 'fr';
+    var yearLink = document.querySelector('.years a[aria-current]');
+    var yearLabel = yearLink ? yearLink.textContent : '';
+    var all = eventList.querySelectorAll('.event');
+    var back = document.createElement('p');
+    back.className = 'single-back';
+    back.hidden = true;
+    back.innerHTML = '<a href="' + location.pathname + '"></a>';
+    back.firstChild.textContent = '← ' + (isFr ? 'Tous les événements ' + yearLabel + ' (' + all.length + ')'
+                                               : yearLabel + '년 행사 전체 보기 (' + all.length + '개)');
+    eventList.parentNode.insertBefore(back, eventList);
+    var baseTitle = document.title;
+    var focusEvent = function () {
+      var id = decodeURIComponent(location.hash.slice(1));
+      var target = id && document.getElementById(id);
+      var single = !!(target && target.classList.contains('event') && eventList.contains(target));
+      content.classList.toggle('is-single', single);
+      back.hidden = !single;
+      all.forEach(function (ev) { ev.classList.toggle('is-target', ev === target); });
+      if (single) {
+        target.hidden = false;
+        var h = target.querySelector('h2, h3');
+        document.title = (h ? h.textContent + ' | ' : '') + baseTitle;
+        // Start at the top (title, then the way back), not at the browser's jump to the anchor.
+        window.scrollTo(0, 0);
+        setTimeout(function () { window.scrollTo(0, 0); }, 0);
+      } else {
+        document.title = baseTitle;
+      }
+    };
+    back.firstChild.addEventListener('click', function (e) {
+      e.preventDefault();
+      history.pushState(null, '', location.pathname + location.search);
+      focusEvent();
+      window.scrollTo(0, 0);
+    });
+    window.addEventListener('hashchange', focusEvent);
+    window.addEventListener('popstate', focusEvent);
+    focusEvent();
+    window.addEventListener('load', function () { if (content.classList.contains('is-single')) window.scrollTo(0, 0); });
   }
 
   var fr = document.documentElement.lang === 'fr';

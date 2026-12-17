@@ -627,7 +627,12 @@ def activities_html(lang, md_body):
     """Intro, latest events, activity-type cards linking to the filtered archive, then the archive."""
     t = UI[lang]
     root = LANGS[lang]["root"]
-    out = [f'<p class="act-intro">{t["act_intro"]}</p>']
+    # Type chips right under the year chips: browse by year or by type from the top of the page.
+    cats = [c for c in t["cats"] if any(c in e["c"] for e in EVENTS[lang])]
+    jump = [f'<a class="chip type-link" href="#archive" data-filter="all">{t["filter_all"]}</a>']
+    jump += [f'<a class="chip type-link" href="?type={c}#archive" data-filter="{c}">{t["cats"][c]}</a>' for c in cats]
+    out = [f'<nav class="filters type-jump" aria-label="{t["filter_label"]}">{"".join(jump)}</nav>',
+           f'<p class="act-intro">{t["act_intro"]}</p>']
 
     latest = sorted([e for e in EVENTS[lang] if e["d"]], key=lambda e: e["d"], reverse=True)[:3]
     if latest:

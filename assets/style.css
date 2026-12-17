@@ -1624,3 +1624,15 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .lb-next { right: 14px; top: 50%; transform: translateY(-50%); }
 .lightbox button[hidden] { display: none; }
 @media (max-width: 640px) { .lb-prev, .lb-next { top: auto; bottom: 14px; transform: none; } .lb-figure img { max-height: calc(100vh - 190px); } }
+
+/* One event shown alone (year page opened from a link to that event) */
+.content.is-single > .years,
+.content.is-single > .filters,
+.content.is-single > .filter-status,
+.content.is-single .events .event:not(.is-target) { display: none; }
+.single-back { margin: 0 0 1.25rem; }
+.single-back a { font-weight: 600; text-decoration: none; }
+.single-back a:hover, .single-back a:focus-visible { text-decoration: underline; }
+/* Activities page: type chips sit right under the year chips */
+.type-jump { margin: .5rem 0 1.75rem; }
+.type-jump .chip { text-decoration: none; }
