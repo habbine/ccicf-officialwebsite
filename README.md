@@ -16,7 +16,11 @@ Event format in yearly pages:
     Paragraph text…
     *2025년 9월 11일 · 장소*        (French: *11 septembre 2025 · Lieu*)
 
-Events are sorted by the date in the last italic line. Categories (seminars, culture, golf…) are inferred from the Korean title; see `TITLE_KEYS` in `src/build.py`.
+Events are sorted by the date in the last italic line. The part before the first ` · ` is shown above the title as the date; the rest (the place) stays at the foot of the card.
+
+Photos: the first image is the card's cover; the others form a gallery. Galleries over 6 photos show the first 6 and a "more photos" button, so put the most varied photos first. Photos open in an in-page viewer. Give each photo its own short description (alt text). Images whose description contains 포스터, 안내, affiche, panneau or poster are shown whole instead of cropped.
+
+ Categories (seminars, culture, golf…) are inferred from the Korean title; see `TITLE_KEYS` in `src/build.py`.
 
 ## Images and fonts
 - Photos live in `assets/media/`. To add new Wix images, reference the Wix URL and run the "Fetch images from Wix" workflow (Actions tab), which downloads them and rebuilds.

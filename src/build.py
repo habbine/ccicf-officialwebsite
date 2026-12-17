@@ -60,6 +60,8 @@ UI = {
         "older_years": "이전 연도 보기", "year_n": "{n}개",
         "archive_h": "전체 행사 찾기", "archive_p": "2005년부터 지금까지의 모든 행사를 유형과 검색어로 찾아보세요.",
         "no_results": "검색 결과가 없습니다.",
+        "gallery_more": "사진 {n}장 더 보기", "crumbs": "현재 위치", "home": "홈",
+        "next_h": "다음 행사 소식 받기",
         "tiers": {"honor": "명예 회원", "special": "특별 회원", "corporate": "기업 회원",
                   "entrepreneur": "개인사업자 회원", "individual": "개인 회원"},
         "members_intro": "CCICF는 프랑스에 진출한 한국 기업과 기관, 한불 교류에 참여하는 전문가들이 함께하는 상공회의소입니다.",
@@ -91,6 +93,8 @@ UI = {
         "older_years": "Voir les années précédentes", "year_n": "{n}",
         "archive_h": "Tous les événements", "archive_p": "Retrouvez tous les événements depuis 2005 par type ou par mot-clé.",
         "no_results": "Aucun résultat.",
+        "gallery_more": "Voir {n} photos de plus", "crumbs": "Fil d'Ariane", "home": "Accueil",
+        "next_h": "Les prochains événements",
         "tiers": {"honor": "Membres d'honneur", "special": "Membres spéciaux", "corporate": "Membres entreprises",
                   "entrepreneur": "Membres entrepreneurs individuels", "individual": "Membres individuels"},
         "members_intro": "La CCICF réunit des entreprises et institutions coréennes implantées en France, ainsi que des professionnels engagés dans les échanges franco-coréens.",
@@ -110,10 +114,11 @@ TITLE_KEYS = {
     "culture": ["축제", "미술관", "전시", "관람", "특별전", "컬렉션", "기획전", "음악회", "콘서트", "와인", "공연",
                 "영화", "백주년", "아티스트", "오리엔트", "시대", "시음", "크루즈", "투어", "아트", "미술사"],
     "networking": ["송년", "신년", "총회", "갈라", "리셉션"],
-    "external": ["포럼", "시찰", "미팅", "박람회", "페어", "fair", "140 ans"],
+    "external": ["포럼", "시찰", "미팅", "박람회", "페어", "fair", "140 ans", "수교"],
 }
 BODY_KEYS = {"culture": ["미술관", "전시", "작품", "공연", "와인"], "seminar": ["세미나", "강연"]}
-CATS_BY_POS = {}   # slug -> categories in source order (filled while building Korean pages)
+CATS_BY_POS = {}
+GALLERY_VISIBLE = 6   # photos shown before "more photos" in an event gallery   # slug -> categories in source order (filled while building Korean pages)
 
 
 def classify(title, body):
@@ -229,6 +234,9 @@ def render_body(body, lang, slug, title=""):
         if img.parent.name != "a":
             a = soup.new_tag("a", href=full_size(orig, root), target="_blank", rel="noopener")
             a["class"] = "img-link"
+            # Posters and notices carry text: show them whole instead of cropping to the frame.
+            if re.search(r"포스터|안내|affiche|panneau|poster", img.get("alt", ""), re.I):
+                a["class"] = ["img-link", "is-poster"]
             img.wrap(a)
 
     for p in soup.find_all("p"):
@@ -237,6 +245,13 @@ def render_body(body, lang, slug, title=""):
             if len(kids) > 1:
                 p.name = "div"
                 p["class"] = "gallery"
+                if len(kids) > GALLERY_VISIBLE:
+                    p["class"] = ["gallery", "is-long"]
+                    btn = soup.new_tag("button", type="button")
+                    btn["class"] = "gallery-more"
+                    btn["hidden"] = ""
+                    btn.string = t["gallery_more"].format(n=len(kids) - GALLERY_VISIBLE)
+                    p.insert_after(btn)
             else:
                 p["class"] = "figure"
 
@@ -267,6 +282,17 @@ def render_body(body, lang, slug, title=""):
         if ems:
             ems[-1]["class"] = "event-meta"
             meta_line = ems[-1].get_text(" ", strip=True)
+            # Date shown above the title (CSS order); the place stays at the foot of the card.
+            date_txt, sep, place = meta_line.partition(" · ")
+            date_p = soup.new_tag("p")
+            date_p["class"] = "event-date"
+            date_p.string = date_txt.strip()
+            h3.insert_after(date_p)
+            if sep and place.strip():
+                ems[-1].clear()
+                ems[-1].append(place.strip())
+            else:
+                ems[-1].decompose()
         if media.contents:
             art.append(media)
         else:
@@ -326,6 +352,12 @@ def render_body(body, lang, slug, title=""):
         for c in cards:
             grid.append(c)
 
+    if slug in YEARS:
+        for art in soup.find_all("article", class_="event"):
+            h = art.find("h3")
+            if h:
+                h.name = "h2"
+
     # Statutes: anchor every article and add a table of contents.
     if slug == "bylaws":
         heads = soup.find_all("h2")
@@ -376,6 +408,20 @@ def nav_html(lang, current):
     return "".join(items)
 
 
+def crumbs_html(lang, slug):
+    """Home › section, so visitors on a year or 'about' page can see where they are."""
+    t = UI[lang]
+    items = [(t["home"], "index.html")]
+    for label, target in t["nav"]:
+        if isinstance(target, list) and slug in [s for _, s in target]:
+            items.append((label, None))
+        elif target == "activities" and slug in YEARS:
+            items.append((label, "activities.html"))
+    lis = "".join(f'<li><a href="{href}">{html.escape(label)}</a></li>' if href else f'<li>{html.escape(label)}</li>'
+                  for label, href in items)
+    return f'<nav class="crumbs" aria-label="{html.escape(t["crumbs"])}"><ol>{lis}</ol></nav>'
+
+
 def years_html(lang, current):
     links = []
     for y in YEARS:
@@ -415,9 +461,14 @@ def page(lang, slug, title, body_html, home=False):
     else:
         extra = years_html(lang, slug) if (slug in YEARS or slug == "activities") else ""
         filt = filters_html(lang, body_html) if slug in YEARS else ""
-        main = (f'<header class="page-head"><div class="wrap"><p class="eyebrow">CCICF</p>'
+        next_band = ""
+        if slug in YEARS:
+            next_band = (f'<section class="follow-band next-band" aria-labelledby="next-h"><div class="wrap follow-band-inner">'
+                         f'<div><h2 id="next-h">{t["next_h"]}</h2><p>{t["band_p"]} '
+                         f'<a href="contact.html">{t["email_cta"]}</a></p></div>{follow_html(lang)}</div></section>')
+        main = (f'<header class="page-head"><div class="wrap">{crumbs_html(lang, slug)}'
                 f'<h1>{html.escape(title)}</h1></div></header>'
-                f'<div class="wrap content">{extra}{filt}{body_html}</div>')
+                f'<div class="wrap content">{extra}{filt}{body_html}</div>{next_band}')
     alt = "".join(f'<link rel="alternate" hreflang="{l}" href="{url_for(l, slug)}">' for l in LANGS)
     alt += f'<link rel="alternate" hreflang="x-default" href="{url_for("ko", slug)}">'
     return f"""<!doctype html>

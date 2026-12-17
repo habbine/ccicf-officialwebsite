@@ -61,7 +61,7 @@ CCICF 한불상공회의소는 프랑스에 진출한 한국 기업들을 중심
 
 [사진 보기](2026.html)
 
-### France-Corée : 140 ans d'histoire et d'amitié partagées
+### 한불 수교 140주년 심포지엄 「France-Corée : 140 ans d'histoire et d'amitié partagées」
 
 - **일시:** 2026년 10월 16일(금)
 

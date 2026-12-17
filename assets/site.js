@@ -118,4 +118,106 @@
   if (content && cards.length && content.querySelector(':scope > .filters')) {
     setup(content, Array.prototype.slice.call(cards));
   }
+
+  var fr = document.documentElement.lang === 'fr';
+  var T = fr
+    ? { viewer: 'Visionneuse de photos', close: 'Fermer', prev: 'Photo précédente', next: 'Photo suivante',
+        original: 'Ouvrir l’original', view: 'agrandir' }
+    : { viewer: '사진 보기', close: '닫기', prev: '이전 사진', next: '다음 사진',
+        original: '원본 파일 열기', view: '크게 보기' };
+
+  // Year pages: keep the current year visible in the scrollable row of years.
+  var curYear = document.querySelector('.years a[aria-current]');
+  if (curYear) {
+    var row = curYear.parentElement;
+    if (row.scrollWidth > row.clientWidth) row.scrollLeft = curYear.offsetLeft - row.clientWidth / 2 + curYear.offsetWidth / 2;
+  }
+
+  // Long galleries: first photos, then "more photos". Without JavaScript every photo stays visible.
+  document.querySelectorAll('.gallery.is-long').forEach(function (g) {
+    var btn = g.nextElementSibling;
+    if (!btn || !btn.classList.contains('gallery-more')) return;
+    g.classList.add('is-collapsed');
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      var firstHidden = g.querySelectorAll('a')[6];
+      g.classList.remove('is-collapsed');
+      btn.hidden = true;
+      if (firstHidden) firstHidden.focus();
+    });
+  });
+
+  // Photo viewer: photos open in the page, with previous/next, keyboard and swipe.
+  // Without JavaScript (or without <dialog>), the links still open the full-size file.
+  var photoLinks = document.querySelectorAll('.content a.img-link');
+  if (photoLinks.length && typeof HTMLDialogElement === 'function') {
+    var dlg = document.createElement('dialog');
+    dlg.className = 'lightbox';
+    dlg.setAttribute('aria-label', T.viewer);
+    dlg.innerHTML =
+      '<figure class="lb-figure"><img alt=""><figcaption></figcaption></figure>' +
+      '<p class="lb-bar"><span class="lb-count" aria-live="polite"></span><a class="lb-orig" target="_blank" rel="noopener"></a></p>' +
+      '<button type="button" class="lb-prev">‹</button><button type="button" class="lb-next">›</button>' +
+      '<button type="button" class="lb-close">×</button>';
+    document.body.appendChild(dlg);
+    var lbImg = dlg.querySelector('img'), lbCap = dlg.querySelector('figcaption');
+    var lbCount = dlg.querySelector('.lb-count'), lbOrig = dlg.querySelector('.lb-orig');
+    var btnPrev = dlg.querySelector('.lb-prev'), btnNext = dlg.querySelector('.lb-next'), btnClose = dlg.querySelector('.lb-close');
+    btnPrev.setAttribute('aria-label', T.prev);
+    btnNext.setAttribute('aria-label', T.next);
+    btnClose.setAttribute('aria-label', T.close);
+    lbOrig.textContent = T.original;
+    var group = [], index = 0, opener = null;
+
+    function altOf(a) { var i = a.querySelector('img'); return i ? i.alt : ''; }
+    function show(i) {
+      index = (i + group.length) % group.length;
+      var a = group[index];
+      lbImg.src = a.href;
+      lbImg.alt = altOf(a);
+      lbCap.textContent = altOf(a);
+      lbCount.textContent = group.length > 1 ? (index + 1) + ' / ' + group.length : '';
+      lbOrig.href = a.href;
+      btnPrev.hidden = btnNext.hidden = group.length < 2;
+      [index - 1, index + 1].forEach(function (j) {   // preload neighbours
+        var n = group[(j + group.length) % group.length];
+        if (n) { var im = new Image(); im.src = n.href; }
+      });
+    }
+    function scopeOf(a) { return a.closest('article') || a.closest('.gallery') || a.parentElement; }
+
+    photoLinks.forEach(function (a) {
+      a.setAttribute('aria-label', altOf(a) + ' (' + T.view + ')');
+      a.removeAttribute('target');
+      a.addEventListener('click', function (e) {
+        if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        group = Array.prototype.slice.call(scopeOf(a).querySelectorAll('a.img-link'));
+        opener = a;
+        show(group.indexOf(a));
+        dlg.showModal();
+        btnClose.focus();
+      });
+    });
+    btnPrev.addEventListener('click', function () { show(index - 1); });
+    btnNext.addEventListener('click', function () { show(index + 1); });
+    btnClose.addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { show(index - 1); e.preventDefault(); }
+      if (e.key === 'ArrowRight') { show(index + 1); e.preventDefault(); }
+    });
+    dlg.addEventListener('close', function () {
+      lbImg.removeAttribute('src');
+      if (opener) opener.focus();
+    });
+    var startX = null;
+    dlg.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
+    dlg.addEventListener('touchend', function (e) {
+      if (startX === null) return;
+      var dx = e.changedTouches[0].clientX - startX;
+      startX = null;
+      if (Math.abs(dx) > 50 && group.length > 1) show(index + (dx < 0 ? 1 : -1));
+    });
+  }
 })();
