@@ -18,8 +18,10 @@ CCICF 한불상공회의소는 프랑스에 진출한 한국 기업들을 중심
 ## 2025/2026년 행사
 
 ![CCICF 2026 송년의 밤, 2026년 12월 16일](/assets/media/ccicf-year-end-2026-speech.jpg)
-![CCICF 장학금 2026 안내: 1인당 1,000유로, INALCO와 Université Paris Cité 한국어 전공 학생](/assets/media/ccicf-scholarship-2026.jpg)
 ![CCICF 와인 테이스팅에 참석한 회원들, 2026년 11월](/assets/media/ccicf-wine-class-2026-11-1.jpg)
+![파리 시청 앞 단체 사진](https://static.wixstatic.com/media/aeec53_4bdf7ccb47ed4e8fa6ba14624753e2f1~mv2.jpeg)
+![파리 시청 앞 가족 참가자 단체 사진](https://static.wixstatic.com/media/aeec53_3484c86628c64ff086c30359476027cb~mv2.jpeg)
+![루브르 박물관 앞 투어 참가자들](/assets/media/ccicf-walking-tour-2026-louvre.jpg)
 ![‘France-Corée : 140 ans d’histoire et d’amitié partagées’ 행사 연설](https://static.wixstatic.com/media/aeec53_caa45cd911234f819cffc39024ec5f78~mv2.png)
 ![‘France-Corée : 140 ans’ 행사 패널 토론, 2026년 10월 16일](https://static.wixstatic.com/media/aeec53_bbb9dac61c1f4f63b96fb6946ff893f2~mv2.jpg)
 ![박람회 강연장의 CCICF 발표](https://static.wixstatic.com/media/aeec53_da4f7af40c434c7faba7dd1df137d048~mv2.png)
@@ -27,9 +29,7 @@ CCICF 한불상공회의소는 프랑스에 진출한 한국 기업들을 중심
 ![재불한인여성회 ‘사랑의 김치 나눔 축제’ 포스터](https://static.wixstatic.com/media/aeec53_8b683417c1ff4423beab031f11542e47~mv2.jpg)
 ![CCICF E-invoicing 세미나 포스터](https://static.wixstatic.com/media/dfe178_afc2e3d5e6a845bb9469bf7e62a991d5~mv2.jpg)
 ![세미나 참석자들](https://static.wixstatic.com/media/aeec53_806dcfe6be9a47eeaef648b39abf2754~mv2.jpg)
-![파리 시청 앞 단체 사진](https://static.wixstatic.com/media/aeec53_4bdf7ccb47ed4e8fa6ba14624753e2f1~mv2.jpeg)
-![파리 시청 앞 가족 참가자 단체 사진](https://static.wixstatic.com/media/aeec53_3484c86628c64ff086c30359476027cb~mv2.jpeg)
-![루브르 박물관 앞 투어 참가자들](/assets/media/ccicf-walking-tour-2026-louvre.jpg)
+![CCICF 장학금 2026 안내: 1인당 1,000유로, INALCO와 Université Paris Cité 한국어 전공 학생](/assets/media/ccicf-scholarship-2026.jpg)
 ![CCICF 제22회 연례총회 안내, Salon Grand Opéra](https://static.wixstatic.com/media/dfe178_77d1ce1399084a55b72bb903cebd93be~mv2.jpg)
 ![제22회 연례총회 진행 모습](https://static.wixstatic.com/media/dfe178_f97a9817cf8e4ddb829baa9703b8bad8~mv2.jpg)
 ![제22회 연례총회 회의장](https://static.wixstatic.com/media/dfe178_e3f381d74f3842af8ad74a8ef69ad6db~mv2.jpg)
@@ -42,12 +42,6 @@ CCICF 한불상공회의소는 프랑스에 진출한 한국 기업들을 중심
 회원사와 내빈 70명이 센강 위 선상에서 만찬과 라이브 음악, 경품 추첨을 즐기며 한 해를 마무리했습니다.
 
 [사진 보기](2026.html)
-
-### CCICF 장학금 2026
-
-CCICF가 INALCO와 파리 시테 대학교(Université Paris Cité) 한국어 전공 학생(Licence LLCER)에게 1인당 1,000유로의 장학금을 기부했습니다. 지원자는 양국 사회에 대한 기여, 실현 가능성, 관련 경험 등 7개 항목, 20점 만점 기준으로 평가되었습니다. 대학이 후보 3명을 추천하고, CCICF 회원 투표와 대학과의 협의를 거쳐 최종 수혜자를 결정했습니다.
-
-[선발 기준과 절차 자세히 보기](2026.html)
 
 ### CCICF 프라이빗 와인 테이스팅
 
@@ -66,6 +60,18 @@ CCICF가 INALCO와 파리 시테 대학교(Université Paris Cité) 한국어 �
 회원과 가족들이 파리 시청에서 루브르까지 걸으며 파리의 역사를 배웠습니다. [『파리 시간 여행』 소개 기사 보기](https://www.francezone.com/news/articleView.html?idxno=2497226)
 
 [사진 보기](2026.html)
+
+### France-Corée : 140 ans d'histoire et d'amitié partagées
+
+- **일시:** 2026년 10월 16일(금)
+
+2026년 10월 16일, 프랑스 국민의회(Assemblée nationale)에서 한국과 프랑스 간 외교 관계 140주년을 기념하는 심포지엄이 열렸습니다. 정치, 외교, 경제계 인사들이 모여 공유된 역사를 돌아보고 양국 협력의 미래를 함께 고민했습니다.
+
+양국의 외교 관계는 1886년 조선과 프랑스가 최초의 조약을 체결하면서 시작되었습니다. 이후 두 나라는 문화, 무역, 산업 분야에서 관계를 쌓아 왔습니다. 오늘날 이 역사는 끝이 아니라 새로운 출발을 위한 토대입니다.
+
+심포지엄의 핵심 질문은 명확했습니다. 우리가 함께 만들어 갈 미래는 무엇인가. 주요 논의 주제는 경제 협력, 혁신과 기술, 그리고 인적·문화 교류였습니다.
+
+기념일은 지난 역사를 돌아보는 시간입니다. 그러나 실질적인 성과는 이후의 구체적인 프로젝트, 파트너십, 그리고 이를 실현하려는 전문가들의 노력에서 나옵니다. 이 이정표에 기여해 주신 모든 분들께 감사드리며, 앞으로도 함께 만들어 나가겠습니다.
 
 ### 사랑의 김치 나눔 축제 (재불한인여성회)
 
@@ -87,22 +93,15 @@ CCI France-Corée(CCICF)는 회계법인 Yavrouyan과 함께 주프랑스 대한
 
 이번 세미나는 이러한 주제를 점검하고 참석자들이 실무자로서 의견을 나누는 자리였습니다. 한국과 프랑스 간 비즈니스 관계를 증진한다는 CCICF의 취지를 담았습니다.
 
-### France-Corée : 140 ans d'histoire et d'amitié partagées
+### CCICF 장학금 2026
 
-- **일시:** 2026년 10월 16일(금)
+CCICF가 INALCO와 파리 시테 대학교(Université Paris Cité) 한국어 전공 학생(Licence LLCER)에게 1인당 1,000유로의 장학금을 기부했습니다. 지원자는 양국 사회에 대한 기여, 실현 가능성, 관련 경험 등 7개 항목, 20점 만점 기준으로 평가되었습니다. 대학이 후보 3명을 추천하고, CCICF 회원 투표와 대학과의 협의를 거쳐 최종 수혜자를 결정했습니다.
 
-2026년 10월 16일, 프랑스 국민의회(Assemblée nationale)에서 한국과 프랑스 간 외교 관계 140주년을 기념하는 심포지엄이 열렸습니다. 정치, 외교, 경제계 인사들이 모여 공유된 역사를 돌아보고 양국 협력의 미래를 함께 고민했습니다.
-
-양국의 외교 관계는 1886년 조선과 프랑스가 최초의 조약을 체결하면서 시작되었습니다. 이후 두 나라는 문화, 무역, 산업 분야에서 관계를 쌓아 왔습니다. 오늘날 이 역사는 끝이 아니라 새로운 출발을 위한 토대입니다.
-
-심포지엄의 핵심 질문은 명확했습니다. 우리가 함께 만들어 갈 미래는 무엇인가. 주요 논의 주제는 경제 협력, 혁신과 기술, 그리고 인적·문화 교류였습니다.
-
-기념일은 지난 역사를 돌아보는 시간입니다. 그러나 실질적인 성과는 이후의 구체적인 프로젝트, 파트너십, 그리고 이를 실현하려는 전문가들의 노력에서 나옵니다. 이 이정표에 기여해 주신 모든 분들께 감사드리며, 앞으로도 함께 만들어 나가겠습니다.
+[선발 기준과 절차 자세히 보기](2026.html)
 
 ### 제22회 연례총회
 
 - **장소:** Salon Grand Opéra
-
 
 ## 사진으로 보는 CCICF
 

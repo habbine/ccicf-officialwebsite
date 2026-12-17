@@ -321,7 +321,8 @@ def render_body(body, lang, slug, title=""):
             else:
                 node.extract()
             node = nxt
-        cards.sort(key=lambda c: (c["data-date"] == "", c["data-date"]))
+        # Newest first; undated events last.
+        cards = sorted((c for c in cards if c["data-date"]), key=lambda c: c["data-date"], reverse=True) + [c for c in cards if not c["data-date"]]
         for c in cards:
             grid.append(c)
 

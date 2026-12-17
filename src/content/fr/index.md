@@ -18,8 +18,10 @@ En 2026, année Eulsa, nous redoublerons d'efforts pour contribuer plus encore �
 ## Événements 2025/2026
 
 ![Soirée de fin d'année 2026 de la CCICF, 16 décembre 2026](/assets/media/ccicf-year-end-2026-speech.jpg)
-![Bourses CCICF 2026 : 1 000 € chacune pour des étudiants en coréen de l'INALCO et de l'Université Paris Cité](/assets/media/ccicf-scholarship-2026.jpg)
 ![Membres participant à la dégustation de vins de la CCICF, novembre 2026](/assets/media/ccicf-wine-class-2026-11-1.jpg)
+![Photo de groupe devant l’Hôtel de Ville de Paris](https://static.wixstatic.com/media/aeec53_4bdf7ccb47ed4e8fa6ba14624753e2f1~mv2.jpeg)
+![Photo de groupe avec familles devant l’Hôtel de Ville de Paris](https://static.wixstatic.com/media/aeec53_3484c86628c64ff086c30359476027cb~mv2.jpeg)
+![Participants devant le musée du Louvre](/assets/media/ccicf-walking-tour-2026-louvre.jpg)
 ![Discours lors de « France-Corée : 140 ans d’histoire et d’amitié partagées »](https://static.wixstatic.com/media/aeec53_caa45cd911234f819cffc39024ec5f78~mv2.png)
 ![Table ronde « France-Corée : 140 ans », 16 octobre 2026](https://static.wixstatic.com/media/aeec53_bbb9dac61c1f4f63b96fb6946ff893f2~mv2.jpg)
 ![Présentation de la CCICF dans l’espace conférences d’un salon](https://static.wixstatic.com/media/aeec53_da4f7af40c434c7faba7dd1df137d048~mv2.png)
@@ -27,9 +29,7 @@ En 2026, année Eulsa, nous redoublerons d'efforts pour contribuer plus encore �
 ![Affiche de la « Fête du partage du kimchi » de l’AFCF KOWIN France](https://static.wixstatic.com/media/aeec53_8b683417c1ff4423beab031f11542e47~mv2.jpg)
 ![Affiche du séminaire CCICF sur la facturation électronique](https://static.wixstatic.com/media/dfe178_afc2e3d5e6a845bb9469bf7e62a991d5~mv2.jpg)
 ![Participants à un séminaire](https://static.wixstatic.com/media/aeec53_806dcfe6be9a47eeaef648b39abf2754~mv2.jpg)
-![Photo de groupe devant l’Hôtel de Ville de Paris](https://static.wixstatic.com/media/aeec53_4bdf7ccb47ed4e8fa6ba14624753e2f1~mv2.jpeg)
-![Photo de groupe avec familles devant l’Hôtel de Ville de Paris](https://static.wixstatic.com/media/aeec53_3484c86628c64ff086c30359476027cb~mv2.jpeg)
-![Participants devant le musée du Louvre](/assets/media/ccicf-walking-tour-2026-louvre.jpg)
+![Bourses CCICF 2026 : 1 000 € chacune pour des étudiants en coréen de l'INALCO et de l'Université Paris Cité](/assets/media/ccicf-scholarship-2026.jpg)
 ![Panneau de la 22e assemblée générale annuelle de la CCICF, Salon Grand Opéra](https://static.wixstatic.com/media/dfe178_77d1ce1399084a55b72bb903cebd93be~mv2.jpg)
 ![Déroulement de la 22e assemblée générale annuelle](https://static.wixstatic.com/media/dfe178_f97a9817cf8e4ddb829baa9703b8bad8~mv2.jpg)
 ![Salle de la 22e assemblée générale annuelle](https://static.wixstatic.com/media/dfe178_e3f381d74f3842af8ad74a8ef69ad6db~mv2.jpg)
@@ -42,12 +42,6 @@ En 2026, année Eulsa, nous redoublerons d'efforts pour contribuer plus encore �
 70 membres et invités ont clôturé l'année sur la Seine, autour d'un dîner, de musique live et d'un tirage au sort.
 
 [Voir les photos](2026.html)
-
-### Bourses CCICF 2026
-
-La CCICF a fait don de bourses de 1 000 € chacune à des étudiants en coréen de l'INALCO et de l'Université Paris Cité (Licence LLCER). Les candidatures ont été notées sur 20 points selon sept critères, dont la contribution aux deux sociétés, la faisabilité et l'expérience pertinente. L'université a présélectionné trois candidats ; les membres de la CCICF ont voté, puis le choix final a été arrêté en concertation avec l'université.
-
-[Voir les critères et la procédure](2026.html)
 
 ### Dégustation de vins privée de la CCICF
 
@@ -66,6 +60,18 @@ Avec l'expert Kim Gyu-hak (« France Wayo »), les participants ont fait « le t
 Des membres et leurs familles ont découvert l'histoire de Paris à pied, de l'Hôtel de Ville au Louvre. [Présentation du livre (en coréen)](https://www.francezone.com/news/articleView.html?idxno=2497226)
 
 [Voir les photos](2026.html)
+
+### France-Corée : 140 ans d'histoire et d'amitié partagées
+
+- **Date :** vendredi 16 octobre 2026
+
+Le 16 octobre 2026, l'Assemblée nationale française à Paris a accueilli un symposium célébrant les 140 ans des relations diplomatiques entre la France et la Corée. Des responsables politiques, diplomatiques et économiques s'y sont réunis pour revenir sur une histoire partagée et s'interroger sur l'avenir de cette coopération.
+
+Les relations remontent à 1886, date du premier traité signé entre la France et la dynastie Joseon. Depuis, les deux pays ont tissé des liens dans la culture, le commerce et l'industrie. Aujourd'hui, cette histoire constitue un socle plutôt qu'un aboutissement.
+
+La question centrale du symposium était simple : quel avenir pouvons-nous construire ensemble ? Trois thèmes sont ressortis : la coopération économique, l'innovation et les technologies, et les échanges humains et culturels.
+
+Les anniversaires sont l'occasion de faire le point. Le travail véritable commence ensuite, dans des projets concrets, des partenariats et la volonté des professionnels de les mener. Merci à tous ceux qui ont contribué à cette étape. Continuons à construire.
 
 ### Fête du partage du kimchi (AFCF KOWIN France)
 
@@ -87,22 +93,15 @@ La facturation électronique transforme la manière dont les entreprises émette
 
 Ce séminaire a permis de faire le point sur ces sujets et d'échanger entre professionnels, dans l'esprit de la CCICF : faciliter les relations d'affaires entre la France et la Corée.
 
-### France-Corée : 140 ans d'histoire et d'amitié partagées
+### Bourses CCICF 2026
 
-- **Date :** vendredi 16 octobre 2026
+La CCICF a fait don de bourses de 1 000 € chacune à des étudiants en coréen de l'INALCO et de l'Université Paris Cité (Licence LLCER). Les candidatures ont été notées sur 20 points selon sept critères, dont la contribution aux deux sociétés, la faisabilité et l'expérience pertinente. L'université a présélectionné trois candidats ; les membres de la CCICF ont voté, puis le choix final a été arrêté en concertation avec l'université.
 
-Le 16 octobre 2026, l'Assemblée nationale française à Paris a accueilli un symposium célébrant les 140 ans des relations diplomatiques entre la France et la Corée. Des responsables politiques, diplomatiques et économiques s'y sont réunis pour revenir sur une histoire partagée et s'interroger sur l'avenir de cette coopération.
-
-Les relations remontent à 1886, date du premier traité signé entre la France et la dynastie Joseon. Depuis, les deux pays ont tissé des liens dans la culture, le commerce et l'industrie. Aujourd'hui, cette histoire constitue un socle plutôt qu'un aboutissement.
-
-La question centrale du symposium était simple : quel avenir pouvons-nous construire ensemble ? Trois thèmes sont ressortis : la coopération économique, l'innovation et les technologies, et les échanges humains et culturels.
-
-Les anniversaires sont l'occasion de faire le point. Le travail véritable commence ensuite, dans des projets concrets, des partenariats et la volonté des professionnels de les mener. Merci à tous ceux qui ont contribué à cette étape. Continuons à construire.
+[Voir les critères et la procédure](2026.html)
 
 ### 22e assemblée générale annuelle
 
 - **Lieu :** Salon Grand Opéra
-
 
 ## La CCICF en images
 
