@@ -1636,3 +1636,11 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 /* Activities page: type chips sit right under the year chips */
 .type-jump { margin: .5rem 0 1.75rem; }
 .type-jump .chip { text-decoration: none; }
+
+/* Body text justified on every page (Korean keeps whole words; French hyphenates long words) */
+main p, main li, main dd, main blockquote, main figcaption, main td,
+.site-foot p { text-align: justify; hyphens: auto; }
+/* Short controls and labels stay left-aligned */
+main .filter-status, main .single-back, main .more-years-wrap,
+main .lb-bar, main .latest-card, main .arch-list li, .lightbox figcaption { text-align: left; hyphens: manual; }
+.lightbox figcaption { text-align: center; }
