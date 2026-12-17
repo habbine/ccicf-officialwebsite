@@ -22,7 +22,7 @@ members:
   - {tier: honor, name: "OCDE", ko: "OECD 경제협력개발기구", sector: public, url: "https://www.oecd.org/en.html", match: ["OECD"]}
 
   # Membres spéciaux
-  - {tier: special, name: "Cabinet Archè", ko: "법무법인 아르케", sector: advisory, url: "https://archelegal.com", match: ["아르케", "ARCHE", "Arche"]}
+  - {tier: special, name: "Archè (Cabinet d'avocats)", ko: "법무법인 아르케", sector: advisory, url: "https://archelegal.com", match: ["아르케", "ARCHE", "Arche"]}
   - {tier: special, name: "FC Logistique", ko: "FC 로지스틱", sector: transport, url: "", match: ["FC 로지스틱", "FC Logistique"]}
   - {tier: special, name: "Hyosung TNC", ko: "효성 TNC", sector: industry, url: "https://www.hyosungtnc.com/en", match: ["효성"]}
   - {tier: special, name: "Hyundai Motor", ko: "현대자동차", sector: auto, url: "https://www.hyundai.com/fr/fr", match: ["현대자동차"]}

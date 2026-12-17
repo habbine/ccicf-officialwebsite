@@ -20,7 +20,7 @@ title: Organisation
 ### Membres du conseil d'administration
 
 - Ambassade de la République de Corée en France
-- Cabinet Archè
+- Archè (Cabinet d'avocats)
 - FC Logistique
 - Hyundai Motor France
 - KEB Hana Bank, succursale de Paris
