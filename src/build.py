@@ -63,7 +63,7 @@ UI = {
         "tiers": {"honor": "명예 회원", "special": "특별 회원", "corporate_a": "기업 회원 A",
                   "corporate_b": "기업 회원 B", "individual": "개인 회원"},
         "members_intro": "CCICF는 프랑스에 진출한 한국 기업과 기관, 한불 교류에 참여하는 전문가들이 함께하는 상공회의소입니다.",
-        "roles": {"president": "회장", "auditor": "감사", "director": "이사", "advisor": "고문"}, "role_label": "CCICF 직책",
+        "roles": {"president": "회장", "secretary_general": "사무총장", "treasurer": "재무이사", "auditor": "감사", "director": "이사", "advisor": "고문"}, "role_label": "CCICF 직책",
         "sector_label": "업종", "website": "공식 웹사이트", "member_events": "CCICF와 함께한 행사 {n}건",
         "member_count": "{n}개 회원사",
         "cats": {"seminar": "세미나·설명회", "culture": "문화 행사", "golf": "골프", "careers": "취업·창업",
@@ -95,7 +95,7 @@ UI = {
         "tiers": {"honor": "Membres d'honneur", "special": "Membres spéciaux", "corporate_a": "Membres entreprises A",
                   "corporate_b": "Membres entreprises B", "individual": "Membres individuels"},
         "members_intro": "La CCICF réunit des entreprises et institutions coréennes implantées en France, ainsi que des professionnels engagés dans les échanges franco-coréens.",
-        "roles": {"president": "Président", "auditor": "Vérificateur aux comptes", "director": "Administrateur", "advisor": "Conseiller"}, "role_label": "Fonction à la CCICF",
+        "roles": {"president": "Président", "secretary_general": "Secrétaire générale", "treasurer": "Trésorier", "auditor": "Vérificateur aux comptes", "director": "Administrateur", "advisor": "Conseiller"}, "role_label": "Fonction à la CCICF",
         "sector_label": "Secteur", "website": "Site officiel", "member_events": "{n} événement(s) avec la CCICF",
         "member_count": "{n} membre(s)",
         "cats": {"seminar": "Séminaires", "culture": "Culture", "golf": "Golf", "careers": "Emploi & création",
@@ -530,7 +530,7 @@ def members_html(lang):
     def card(m, tier):
         main, sub = names(m)
         sec = m.get("sector") or ""
-        role = (f'<p class="m-role"><span class="visually-hidden">{t["role_label"]} : </span>{t["roles"][m["role"]]}</p>'
+        role = (f'<p class="m-role{" m-role-gold" if m["role"] in ("president", "secretary_general", "treasurer") else ""}"><span class="visually-hidden">{t["role_label"]} : </span>{t["roles"][m["role"]]}</p>'
                 if m.get("role") else "")
         parts = [f'<div class="m-head"><h3>{html.escape(main)}</h3>{role}</div>' if role else f'<h3>{html.escape(main)}</h3>']
         if sub and sub != main:

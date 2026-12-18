@@ -1515,6 +1515,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .m-sub { margin: 0; font-size: 14px; color: var(--ink-soft); }
 .m-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
 .content .member-card .m-role { flex-shrink: 0; margin: 1px 0 0; padding: 3px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; line-height: 1.5; color: #fff; background: var(--navy); white-space: nowrap; }
+.content .member-card .m-role.m-role-gold { color: #2b2105; background: linear-gradient(135deg, #e9cf7a, #c9a227); box-shadow: inset 0 0 0 1px #b08d1e; }
 .m-sector { margin: 4px 0 0; font-size: 13px; font-weight: 500; color: var(--brand-blue); }
 .m-sector::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--brand-red); margin-right: 7px; vertical-align: 1px; }
 .m-site { margin-top: auto; padding-top: 10px; font-size: 14px; font-weight: 500; }

@@ -1,6 +1,6 @@
 # CCICF members — single source for the Korean and French member pages.
 # tier: honor | special | corporate_a | corporate_b | individual
-# role: CCICF board role — president | auditor | director | advisor (leave out if none)
+# role: CCICF board role — president | secretary_general | treasurer | auditor | director | advisor (leave out if none)
 # sector: key from `sectors` below (leave empty if unknown)
 # url: official website, only if verified
 # match: words that identify the member in the Korean event texts (used to list its events)
@@ -24,7 +24,7 @@ members:
   - {tier: honor, name: "OCDE", ko: "OECD 경제협력개발기구", sector: public, url: "https://www.oecd.org/en.html", match: ["OECD"]}
 
   # Membres spéciaux
-  - {tier: special, name: "Archè (Cabinet d'avocats)", role: director, ko: "법무법인 아르케", sector: advisory, url: "https://archelegal.com", match: ["아르케", "ARCHE", "Arche"]}
+  - {tier: special, name: "Archè (Cabinet d'avocats)", role: secretary_general, ko: "법무법인 아르케", sector: advisory, url: "https://archelegal.com", match: ["아르케", "ARCHE", "Arche"]}
   - {tier: special, name: "FC Logistique", role: director, ko: "FC 로지스틱", sector: transport, url: "", match: ["FC 로지스틱", "FC Logistique"]}
   - {tier: special, name: "Hyosung TNC", role: director, ko: "효성 TNC", sector: industry, url: "https://www.hyosungtnc.com/en", match: ["효성"]}
   - {tier: special, name: "Hyundai Motor", role: director, ko: "현대자동차", sector: auto, url: "https://www.hyundai.com/fr/fr", match: ["현대자동차"]}
