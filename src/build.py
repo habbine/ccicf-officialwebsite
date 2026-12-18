@@ -95,7 +95,7 @@ UI = {
         "tiers": {"honor": "Membres d'honneur", "special": "Membres spéciaux", "corporate_a": "Membres entreprises A",
                   "corporate_b": "Membres entreprises B", "individual": "Membres individuels"},
         "members_intro": "La CCICF réunit des entreprises et institutions coréennes implantées en France, ainsi que des professionnels engagés dans les échanges franco-coréens.",
-        "roles": {"president": "Président", "secretary_general": "Secrétaire générale", "treasurer": "Trésorier", "auditor": "Vérificateur aux comptes", "director": "Administrateur", "advisor": "Conseiller"}, "role_label": "Fonction à la CCICF",
+        "roles": {"president": "Président", "secretary_general": "Secrétaire générale", "treasurer": "Trésorier", "auditor": "Vérificateur aux comptes", "director": "Administrateur", "advisor": "Membre honoraire"}, "role_label": "Fonction à la CCICF",
         "sector_label": "Secteur", "website": "Site officiel", "member_events": "{n} événement(s) avec la CCICF",
         "member_count": "{n} membre(s)",
         "cats": {"seminar": "Séminaires", "culture": "Culture", "golf": "Golf", "careers": "Emploi & création",
@@ -530,7 +530,7 @@ def members_html(lang):
     def card(m, tier):
         main, sub = names(m)
         sec = m.get("sector") or ""
-        role = (f'<p class="m-role{" m-role-gold" if m["role"] in ("president", "secretary_general", "treasurer") else ""}"><span class="visually-hidden">{t["role_label"]} : </span>{t["roles"][m["role"]]}</p>'
+        role = (f'<p class="m-role{" m-role-gold" if m["role"] in ("president", "secretary_general", "treasurer", "advisor") else ""}"><span class="visually-hidden">{t["role_label"]} : </span>{t["roles"][m["role"]]}</p>'
                 if m.get("role") else "")
         parts = [f'<div class="m-head"><h3>{html.escape(main)}</h3>{role}</div>' if role else f'<h3>{html.escape(main)}</h3>']
         if sub and sub != main:

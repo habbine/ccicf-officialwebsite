@@ -22,7 +22,7 @@ title: Organisation
 - **Président** — Korean Air
 - **Vérificateur aux comptes** — KEB Hana Bank
 - **Administrateurs** — Archè (Cabinet d'avocats), FC Logistique, Hyosung TNC, Hyundai Motor, KHNP – Korea Hydro & Nuclear Power, Office National du Tourisme Coréen, LG Electronics, Lou & Lang, Samsung Electronics, SK Functional Polymer, Vatech, Agence de voyages EPS
-- **Conseiller** — LEENAX
+- **Membre honoraire** — LEENAX
 
 ## Historique
 
