@@ -20,7 +20,7 @@ title: 조직
 ### Board Members
 
 - **회장** — 대한항공
-- **감사** — KEB 하나은행
+- **재무이사** — KEB 하나은행
 - **이사** — 법무법인 아르케, FC 로지스틱, 효성 TNC, 현대자동차, 한국수력원자력, 한국관광공사, LG전자, 루에랑 (Lou & Lang), 삼성전자, SK Functional Polymer (SKFP), 바텍, EPS 여행사
 - **고문** — 리낙스 (LEENAX)
 
