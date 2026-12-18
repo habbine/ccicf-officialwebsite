@@ -19,18 +19,10 @@ title: Organisation
 
 ### Membres du conseil d'administration
 
-- Ambassade de la République de Corée en France
-- Archè (Cabinet d'avocats)
-- FC Logistique
-- Hyundai Motor France
-- KEB Hana Bank, succursale de Paris
-- KHNP Paris
-- KOTRA
-- LG Electronics France
-- Office National du Tourisme Coréen (KTO), bureau de Paris
-- Samsung Electronics France
-- SK Functional Polymer
-- Vatech Global
+- **Président** — Korean Air
+- **Vérificateur aux comptes** — KEB Hana Bank
+- **Administrateurs** — Archè (Cabinet d'avocats), FC Logistique, Hyosung TNC, Hyundai Motor, KHNP – Korea Hydro & Nuclear Power, Office National du Tourisme Coréen, LG Electronics, Lou & Lang, Samsung Electronics, SK Functional Polymer, Vatech, Agence de voyages EPS
+- **Conseiller** — LEENAX
 
 ## Historique
 

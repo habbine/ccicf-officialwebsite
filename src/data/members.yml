@@ -1,5 +1,6 @@
 # CCICF members — single source for the Korean and French member pages.
 # tier: honor | special | corporate_a | corporate_b | individual
+# role: CCICF board role — president | auditor | director | advisor (leave out if none)
 # sector: key from `sectors` below (leave empty if unknown)
 # url: official website, only if verified
 # match: words that identify the member in the Korean event texts (used to list its events)
@@ -23,24 +24,25 @@ members:
   - {tier: honor, name: "OCDE", ko: "OECD 경제협력개발기구", sector: public, url: "https://www.oecd.org/en.html", match: ["OECD"]}
 
   # Membres spéciaux
-  - {tier: special, name: "Archè (Cabinet d'avocats)", ko: "법무법인 아르케", sector: advisory, url: "https://archelegal.com", match: ["아르케", "ARCHE", "Arche"]}
-  - {tier: special, name: "FC Logistique", ko: "FC 로지스틱", sector: transport, url: "", match: ["FC 로지스틱", "FC Logistique"]}
-  - {tier: special, name: "Hyosung TNC", ko: "효성 TNC", sector: industry, url: "https://www.hyosungtnc.com/en", match: ["효성"]}
-  - {tier: special, name: "Hyundai Motor", ko: "현대자동차", sector: auto, url: "https://www.hyundai.com/fr/fr", match: ["현대자동차"]}
-  - {tier: special, name: "KEB Hana Bank", ko: "KEB 하나은행", sector: finance, url: "https://global.1qbank.com/lounge/paris/et/index.html", match: ["하나은행", "하나외환"]}
+  - {tier: special, name: "Archè (Cabinet d'avocats)", role: director, ko: "법무법인 아르케", sector: advisory, url: "https://archelegal.com", match: ["아르케", "ARCHE", "Arche"]}
+  - {tier: special, name: "FC Logistique", role: director, ko: "FC 로지스틱", sector: transport, url: "", match: ["FC 로지스틱", "FC Logistique"]}
+  - {tier: special, name: "Hyosung TNC", role: director, ko: "효성 TNC", sector: industry, url: "https://www.hyosungtnc.com/en", match: ["효성"]}
+  - {tier: special, name: "Hyundai Motor", role: director, ko: "현대자동차", sector: auto, url: "https://www.hyundai.com/fr/fr", match: ["현대자동차"]}
+  - {tier: special, name: "KEB Hana Bank", role: auditor, ko: "KEB 하나은행", sector: finance, url: "https://global.1qbank.com/lounge/paris/et/index.html", match: ["하나은행", "하나외환"]}
   - {tier: corporate_a, name: "Kia", ko: "기아", sector: auto, url: "https://www.kia.com/fr/", match: ["기아자동차"]}
-  - {tier: special, name: "KHNP – Korea Hydro & Nuclear Power", ko: "한국수력원자력", sector: energy, url: "https://www.khnp.co.kr/eng/index.do", match: ["한국수력원자력", "한수원"]}
-  - {tier: corporate_a, name: "Office National du Tourisme Coréen", ko: "한국관광공사", sector: tourism, url: "https://french.visitkorea.or.kr/svc/main/index.do", match: ["관광공사"]}
-  - {tier: special, name: "Korean Air", ko: "대한항공", sector: transport, url: "https://www.koreanair.com/fr/fr", match: ["대한항공"]}
+  - {tier: special, name: "KHNP – Korea Hydro & Nuclear Power", role: director, ko: "한국수력원자력", sector: energy, url: "https://www.khnp.co.kr/eng/index.do", match: ["한국수력원자력", "한수원"]}
+  - {tier: corporate_a, name: "Office National du Tourisme Coréen", role: director, ko: "한국관광공사", sector: tourism, url: "https://french.visitkorea.or.kr/svc/main/index.do", match: ["관광공사"]}
+  - {tier: special, name: "Korean Air", role: president, ko: "대한항공", sector: transport, url: "https://www.koreanair.com/fr/fr", match: ["대한항공"]}
   - {tier: corporate_a, name: "KOTRA", ko: "대한무역투자진흥공사", sector: public, url: "https://www.kotra.or.kr/index.do", match: ["코트라", "KOTRA"]}
-  - {tier: corporate_b, name: "LEENAX", ko: "리낙스", sector: "", url: "", match: ["리낙스", "LEENAX"]}
-  - {tier: special, name: "Lou & Lang", ko: "루에랑", sector: food, url: "https://www.louetlang.com/", match: ["루에랑", "Lou & Lang"]}
-  - {tier: special, name: "LG Electronics", ko: "LG전자", sector: electronics, url: "https://www.lg.com/fr/", match: ["LG전자", "LG 전자"]}
-  - {tier: special, name: "Samsung Electronics", ko: "삼성전자", sector: electronics, url: "https://www.samsung.com/fr/", match: ["삼성전자", "삼성 전자"]}
-  - {tier: special, name: "Vatech", ko: "바텍", sector: health, url: "https://www.vatechnetworks.com", match: ["바텍"]}
+  - {tier: corporate_b, name: "LEENAX", role: advisor, ko: "리낙스", sector: "", url: "", match: ["리낙스", "LEENAX"]}
+  - {tier: special, name: "Lou & Lang", role: director, ko: "루에랑", sector: food, url: "https://www.louetlang.com/", match: ["루에랑", "Lou & Lang"]}
+  - {tier: special, name: "LG Electronics", role: director, ko: "LG전자", sector: electronics, url: "https://www.lg.com/fr/", match: ["LG전자", "LG 전자"]}
+  - {tier: special, name: "Samsung Electronics", role: director, ko: "삼성전자", sector: electronics, url: "https://www.samsung.com/fr/", match: ["삼성전자", "삼성 전자"]}
+  - {tier: special, name: "SK Functional Polymer", role: director, ko: "SK Functional Polymer (SKFP)", sector: industry, url: "https://www.sk-fp.com/", match: ["SK Functional Polymer", "SKFP"]}
+  - {tier: special, name: "Vatech", role: director, ko: "바텍", sector: health, url: "https://www.vatechnetworks.com", match: ["바텍"]}
 
   # Membres entreprises A
-  - {tier: corporate_b, name: "Agence de voyages EPS", ko: "EPS 여행사", sector: tourism, url: "https://eparisseoul.fr/", match: ["EPS"]}
+  - {tier: corporate_b, name: "Agence de voyages EPS", role: director, ko: "EPS 여행사", sector: tourism, url: "https://eparisseoul.fr/", match: ["EPS"]}
   - {tier: corporate_a, name: "Forvis Mazars", ko: "포비스 마자르", sector: advisory, url: "https://www.forvismazars.com/group/en", match: ["Mazars", "마자르"]}
   - {tier: corporate_a, name: "HMM (ex-Hyundai Merchant Marine)", ko: "현대상선 (HMM)", sector: transport, url: "https://www.hmm21.com/company.do", match: ["현대상선"]}
   - {tier: corporate_a, name: "Korail", ko: "코레일", sector: transport, url: "https://www.korail.com/intro", match: ["코레일"]}
@@ -51,6 +53,12 @@ members:
   - {tier: corporate_a, name: "LX Pantos", ko: "LX판토스", sector: transport, url: "https://www.lxpantos.com/en/main.do", match: ["판토스"]}
   - {tier: corporate_a, name: "NH Nonghyup", ko: "농협", sector: finance, url: "https://www.nonghyup.com/eng/nacf/current/organization01.do", match: ["농협"]}
   - {tier: corporate_a, name: "Suhyup", ko: "수협", sector: finance, url: "https://www.suhyup.co.kr/sites/suhyup-en/index.do", match: ["수협"]}
+
+  - {tier: corporate_a, name: "Amorepacific", ko: "아모레퍼시픽", sector: food, url: "https://www.apgroup.com/int/en/", match: ["아모레퍼시픽"]}
+  - {tier: corporate_a, name: "Enchem", ko: "엔켐", sector: industry, url: "https://enchem.net", match: ["엔켐", "Enchem"]}
+  - {tier: corporate_a, name: "Hanbul (agence de voyages)", ko: "한불여행사", sector: tourism, url: "", match: ["한불여행사"]}
+  - {tier: corporate_a, name: "Hyundai Capital France", ko: "현대캐피탈", sector: finance, url: "", match: ["현대캐피탈"]}
+  - {tier: corporate_a, name: "KOSME – Korea SMEs and Startups Agency", ko: "중소벤처기업진흥공단", sector: public, url: "https://www.kosmes.or.kr/", match: ["중소벤처기업진흥공단", "중진공"]}
 
   # Membres entreprises B
   - {tier: corporate_b, name: "Achillas", ko: "아킬라스", sector: "", url: "", match: ["아킬라스"]}

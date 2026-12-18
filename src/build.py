@@ -63,6 +63,7 @@ UI = {
         "tiers": {"honor": "명예 회원", "special": "특별 회원", "corporate_a": "기업 회원 A",
                   "corporate_b": "기업 회원 B", "individual": "개인 회원"},
         "members_intro": "CCICF는 프랑스에 진출한 한국 기업과 기관, 한불 교류에 참여하는 전문가들이 함께하는 상공회의소입니다.",
+        "roles": {"president": "회장", "auditor": "감사", "director": "이사", "advisor": "고문"}, "role_label": "CCICF 직책",
         "sector_label": "업종", "website": "공식 웹사이트", "member_events": "CCICF와 함께한 행사 {n}건",
         "member_count": "{n}개 회원사",
         "cats": {"seminar": "세미나·설명회", "culture": "문화 행사", "golf": "골프", "careers": "취업·창업",
@@ -94,6 +95,7 @@ UI = {
         "tiers": {"honor": "Membres d'honneur", "special": "Membres spéciaux", "corporate_a": "Membres entreprises A",
                   "corporate_b": "Membres entreprises B", "individual": "Membres individuels"},
         "members_intro": "La CCICF réunit des entreprises et institutions coréennes implantées en France, ainsi que des professionnels engagés dans les échanges franco-coréens.",
+        "roles": {"president": "Président", "auditor": "Vérificateur aux comptes", "director": "Administrateur", "advisor": "Conseiller"}, "role_label": "Fonction à la CCICF",
         "sector_label": "Secteur", "website": "Site officiel", "member_events": "{n} événement(s) avec la CCICF",
         "member_count": "{n} membre(s)",
         "cats": {"seminar": "Séminaires", "culture": "Culture", "golf": "Golf", "careers": "Emploi & création",
@@ -532,10 +534,12 @@ def members_html(lang):
         if sub and sub != main:
             sub_lang = ' lang="ko"' if lang == "fr" else ""
             parts.append(f'<p class="m-sub"{sub_lang}>{html.escape(sub)}</p>')
+        if m.get("role"):
+            parts.append(f'<p class="m-role"><span class="visually-hidden">{t["role_label"]} : </span>{t["roles"][m["role"]]}</p>')
         if sec:
             parts.append(f'<p class="m-sector"><span class="visually-hidden">{t["sector_label"]} : </span>{sectors[sec][lang]}</p>')
         links = []
-        if m.get("url"):
+        if m.get("url") and tier != "individual":
             links.append(f'<a class="m-site" href="{html.escape(m["url"])}" target="_blank" rel="noopener" '
                          f'aria-label="{html.escape(main)} — {t["website"]} ({t["photo_open"].split(",")[-1].strip()})">{t["website"]} ↗</a>')
         evs = member_events(m, lang)
