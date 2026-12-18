@@ -60,8 +60,8 @@ UI = {
         "older_years": "이전 연도 보기", "year_n": "{n}개",
         "archive_h": "전체 행사 찾기", "archive_p": "2005년부터 지금까지의 모든 행사를 유형과 검색어로 찾아보세요.",
         "no_results": "검색 결과가 없습니다.",
-        "tiers": {"honor": "명예 회원", "special": "특별 회원", "corporate": "기업 회원",
-                  "entrepreneur": "개인사업자 회원", "individual": "개인 회원"},
+        "tiers": {"honor": "명예 회원", "special": "특별 회원", "corporate_a": "기업 회원 A",
+                  "corporate_b": "기업 회원 B", "individual": "개인 회원"},
         "members_intro": "CCICF는 프랑스에 진출한 한국 기업과 기관, 한불 교류에 참여하는 전문가들이 함께하는 상공회의소입니다.",
         "sector_label": "업종", "website": "공식 웹사이트", "member_events": "CCICF와 함께한 행사 {n}건",
         "member_count": "{n}개 회원사",
@@ -91,8 +91,8 @@ UI = {
         "older_years": "Voir les années précédentes", "year_n": "{n}",
         "archive_h": "Tous les événements", "archive_p": "Retrouvez tous les événements depuis 2005 par type ou par mot-clé.",
         "no_results": "Aucun résultat.",
-        "tiers": {"honor": "Membres d'honneur", "special": "Membres spéciaux", "corporate": "Membres entreprises",
-                  "entrepreneur": "Membres entrepreneurs individuels", "individual": "Membres individuels"},
+        "tiers": {"honor": "Membres d'honneur", "special": "Membres spéciaux", "corporate_a": "Membres entreprises A",
+                  "corporate_b": "Membres entreprises B", "individual": "Membres individuels"},
         "members_intro": "La CCICF réunit des entreprises et institutions coréennes implantées en France, ainsi que des professionnels engagés dans les échanges franco-coréens.",
         "sector_label": "Secteur", "website": "Site officiel", "member_events": "{n} événement(s) avec la CCICF",
         "member_count": "{n} membre(s)",
@@ -556,7 +556,7 @@ def members_html(lang):
     btns += [f'<button type="button" class="chip" data-filter="{k}" aria-pressed="false">{sectors[k][lang]}</button>' for k in present]
     out.append(f'<div class="filters" role="group" aria-label="{t["sector_label"]}">{"".join(btns)}</div>'
                f'<p class="filter-status" aria-live="polite" data-template="{html.escape(t["member_count"])}"></p>')
-    for tier in ["special", "corporate", "entrepreneur", "individual"]:
+    for tier in ["special", "corporate_a", "corporate_b", "individual"]:
         group = [m for m in rest if m["tier"] == tier]
         if not group:
             continue

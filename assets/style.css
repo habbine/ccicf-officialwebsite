@@ -1521,7 +1521,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .m-events ul { list-style: none; padding: 0; margin: 6px 0 0; }
 .m-events li { display: flex; flex-direction: column; padding: 6px 0; border-bottom: 1px dashed var(--line); }
 .m-events li:last-child { border-bottom: 0; }
-.tier-entrepreneur .member-card, .tier-individual .member-card { padding: 14px 18px; }
+.tier-corporate_b .member-card, .tier-individual .member-card { padding: 14px 18px; }
 
 /* Activities page */
 .act-intro { font-size: 18px; max-width: 760px; color: var(--ink-soft); margin: 0 0 8px; }
