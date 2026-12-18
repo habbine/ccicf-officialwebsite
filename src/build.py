@@ -530,12 +530,12 @@ def members_html(lang):
     def card(m, tier):
         main, sub = names(m)
         sec = m.get("sector") or ""
-        parts = [f'<h3>{html.escape(main)}</h3>']
+        role = (f'<p class="m-role"><span class="visually-hidden">{t["role_label"]} : </span>{t["roles"][m["role"]]}</p>'
+                if m.get("role") else "")
+        parts = [f'<div class="m-head"><h3>{html.escape(main)}</h3>{role}</div>' if role else f'<h3>{html.escape(main)}</h3>']
         if sub and sub != main:
             sub_lang = ' lang="ko"' if lang == "fr" else ""
             parts.append(f'<p class="m-sub"{sub_lang}>{html.escape(sub)}</p>')
-        if m.get("role"):
-            parts.append(f'<p class="m-role"><span class="visually-hidden">{t["role_label"]} : </span>{t["roles"][m["role"]]}</p>')
         if sec:
             parts.append(f'<p class="m-sector"><span class="visually-hidden">{t["sector_label"]} : </span>{sectors[sec][lang]}</p>')
         links = []
