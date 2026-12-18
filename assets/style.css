@@ -1513,7 +1513,9 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .content .member-card h3 { margin: 0; font-size: 17px; line-height: 1.4; color: var(--navy); }
 .tier-special .member-card h3, .member-card.tier-honor h3 { font-size: 19px; }
 .m-sub { margin: 0; font-size: 14px; color: var(--ink-soft); }
-.content .member-card .m-role { align-self: flex-start; margin: 2px 0 0; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; color: #fff; background: var(--navy); }
+.member-card.has-role { position: relative; }
+.content .member-card.has-role h3 { padding-right: 96px; }
+.content .member-card .m-role { position: absolute; top: 16px; right: 16px; margin: 0; padding: 3px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; line-height: 1.5; color: #fff; background: var(--navy); white-space: nowrap; }
 .m-sector { margin: 4px 0 0; font-size: 13px; font-weight: 500; color: var(--brand-blue); }
 .m-sector::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--brand-red); margin-right: 7px; vertical-align: 1px; }
 .m-site { margin-top: auto; padding-top: 10px; font-size: 14px; font-weight: 500; }

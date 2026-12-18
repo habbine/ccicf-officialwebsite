@@ -548,7 +548,8 @@ def members_html(lang):
                             f'<span class="arch-meta">{html.escape(e["m"])}</span></li>' for e in evs)
             links.append(f'<details class="m-events"><summary>{t["member_events"].format(n=len(evs))}</summary><ul>{items}</ul></details>')
         parts += links
-        return f'<article class="member-card tier-{tier}" data-cats="{sec}">{"".join(parts)}</article>'
+        role_cls = " has-role" if m.get("role") else ""
+        return f'<article class="member-card tier-{tier}{role_cls}" data-cats="{sec}">{"".join(parts)}</article>'
     out = [f'<p class="members-intro">{t["members_intro"]}</p>']
     honor = sorted((m for m in members if m["tier"] == "honor"), key=lambda m: fold(m["name"]))
     rest = [m for m in members if m["tier"] != "honor"]
